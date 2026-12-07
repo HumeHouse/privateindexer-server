@@ -9,4 +9,4 @@ pydantic~=2.14.4
 cryptography~=50.0.2
 unidecode~=1.4.0
 pyjwt~=2.15.1
-bcrypt~=5.0.0
+bcrypt~=5.1.0
