@@ -2,7 +2,7 @@ import os
 
 from privateindexer_server.core import logger
 
-APP_VERSION = "1.12.0"
+APP_VERSION = "1.12.1"
 
 DATA_DIR = "/app/data"
 
