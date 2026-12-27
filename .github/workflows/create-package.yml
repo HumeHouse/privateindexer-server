@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  IMAGE: ghcr.io/humehouse/privateindexer-client
+  IMAGE: ghcr.io/humehouse/privateindexer-server
 
 jobs:
   build-publish-release:
@@ -79,7 +79,7 @@ jobs:
             ${{ env.IMAGE }}:${{ steps.release.outputs.major_minor }}
             ${{ env.IMAGE }}:latest
           labels: |
-            org.opencontainers.image.title=PrivateIndexer Client
+            org.opencontainers.image.title=PrivateIndexer Server
             org.opencontainers.image.version=${{ steps.release.outputs.version }}
             org.opencontainers.image.revision=${{ github.sha }}
             org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
